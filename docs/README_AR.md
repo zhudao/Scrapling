@@ -231,13 +231,12 @@ result.items.to_json("quotes.json")
 <a href="https://visit.decodo.com/Dy6W0b" target="_blank" title="Try the Most Efficient Residential Proxies for Free"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/decodo.png"></a>
 <a href="https://www.webshare.io/?referral_code=48r2m2cd5uz1" target="_blank" title="The Most Reliable Proxy with Unparalleled Performance"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/webshare.png"></a>
 <a href="https://proxiware.com/?ref=scrapling" target="_blank" title="Collect Any Data. At Any Scale."><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/proxiware.png"></a>
-<a href="https://singaporemobileproxy.com/?utm_source=scrapling&utm_medium=sponsor&utm_campaign=paid_test_q4" target="_blank" title="Dedicated 4G/5G mobile proxies on real Singapore SIMs"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/SingaporeMobileProxy.png"></a>
 <a href="http://olostep.com/" target="_blank" title="Web Data Infrastructure for AI"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/olostep.png"></a>
 
 
 <!-- /sponsors -->
 
-<i><sub>هل تريد عرض إعلانك هنا؟ اضغط [هنا](https://github.com/sponsors/D4Vinci) واختر الخطة التي تناسبك!</sub></i>
+<i><sub>هل تريد عرض إعلانك هنا؟ اختر [الباقة الذهبية](https://github.com/sponsors/D4Vinci/sponsorships?tier_id=591422).</sub></i>
 
 ---
 
@@ -265,7 +264,7 @@ result.items.to_json("quotes.json")
 - **تبديل البروكسي**: أداة `ProxyRotator` مدمجة تدعم التبديل الدوري أو المخصص في كل أنواع الجلسات، مع إمكانية تحديد بروكسي مستقل لكل طلب.
 - **حظر النطاقات والإعلانات**: امنع الطلبات إلى نطاقات محددة ونطاقاتها الفرعية، أو فعّل حظر الإعلانات المدمج في أدوات جلب المتصفح، الذي يشمل نحو 3,500 نطاق إعلانات وتتبع معروف.
 - **منع تسريب DNS**: دعم اختياري لـDNS-over-HTTPS لتوجيه استعلامات DNS عبر DoH من Cloudflare، ومنع تسريبها عند استخدام البروكسي.
-- **متصفحات بعيدة**: اتصل بمتصفح يعمل بالفعل عبر CDP باستخدام `cdp_url`، سواء كان على جهازك أو جهاز آخر أو لدى مزود متصفحات، بدلًا من تشغيل متصفح محلي. ويمكنك استخدام نسخة Chromium الخاصة بك مع أي أداة جلب متصفح عبر `executable_path`.
+- **متصفحات بعيدة**: اتصل بمتصفح يعمل بالفعل عبر CDP باستخدام `cdp_url`، سواء كان على جهازك أو جهاز آخر أو لدى مزود متصفحات، بدلًا من تشغيل متصفح محلي. ويمكنك استخدام نسخة Chromium الخاصة بك مع أي أداة جلب متصفح عبر متغير البيئة `SCRAPLING_EXECUTABLE_PATH`.
 - **حفظ ردود API في الخلفية**: فعّل `record_requests=True` في جلسة المتصفح، ثم ابحث في الردود المحفوظة عبر `session.network.search(limit=None)`. اقرأ بيانات API وأخطاء HTTP عبر عمليات تحميل الصفحات دون إعادة الطلبات. للسجل حد أقصى، ويحفظ محتوى الردود النصية.
 - **الدعم غير المتزامن**: دعم كامل في كل أدوات الجلب، مع فئات جلسات مخصصة للعمل غير المتزامن.
 
@@ -520,6 +519,25 @@ pip install scrapling
 
 > [!IMPORTANT]
 > يثبّت هذا الأمر محلّل الصفحات ومتطلباته فقط، دون أدوات الجلب أو متطلبات سطر الأوامر. إذا اكتفيت بهذا التثبيت، سيظهر الخطأ `ModuleNotFoundError` عند استيراد أي شيء من `scrapling.fetchers` أو `scrapling.spiders`، كما في الأمثلة السابقة. لاستخدام أدوات الجلب أو Spiders، ثبّت متطلبات أدوات الجلب أولًا كما يلي.
+
+### إعداد Scrapling باستخدام وكيل الذكاء الاصطناعي
+
+الصق هذه التعليمات في Claude Code أو Codex أو Hermes أو Openclaw أو أي وكيل يمكنه تشغيل أوامر الطرفية:
+
+```text
+ثبّت scrapling[ai] في البيئة الافتراضية لهذا المشروع من الرابط التالي.
+https://pypi.org/project/scrapling/
+شغّل `scrapling install` لتفعيل دعم المتصفح.
+
+نزّل ملف ZIP الرسمي للمهارة وفكّ ضغطه في مجلد مهارات هذا الوكيل.
+https://github.com/D4Vinci/Scrapling/raw/refs/heads/main/agent-skill/Scrapling-Skill.zip
+
+أضف المسار الكامل لملف scrapling-mcp من هذه البيئة إلى إعدادات MCP في هذا الوكيل.
+استدعِ أداة list_sessions من Scrapling للتحقق من الاتصال. أخبرني بالنتيجة،
+أو أخبرني إن كان عليّ إعادة تشغيل التطبيق.
+```
+
+يتولى الوكيل تثبيت Scrapling ومهارته (Agent Skill) وخادم MCP الخاص به.
 
 ### المتطلبات الاختيارية
 
