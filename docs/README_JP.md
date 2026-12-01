@@ -198,12 +198,12 @@ result.items.to_json("quotes.json")
   </tr>
   <tr>
     <td width="200">
-      <a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank" title="hCaptcha solver as an API.">
-        <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/Nonecap.png">
+      <a href="https://www.goproxies.com/" target="_blank" title="Reliable search data, without the CAPTCHA headache.">
+        <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/goproxies.png">
       </a>
     </td>
     <td>
-    Scrapling の実行中に hCaptcha が表示されますか？<a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank">NoneCap</a> は単一の API を通じて有効な hCaptcha トークンを返し、Enterprise のサイトキーにも対応します。登録時に 1,300 クレジットを無料で受け取れます。
+    <a href="https://www.goproxies.com/" target="_blank">GoProxies</a> は 200 以上のロケーションにわたる 8,000 万以上のレジデンシャル IP でお客様のプロジェクトを支援し、高速で信頼性の高い接続、正確な地域指定、あらゆる規模の企業に対応する柔軟なプランを提供します。
     </td>
   </tr>
   <tr>
@@ -227,7 +227,6 @@ result.items.to_json("quotes.json")
 
 <br/>
 
-<a href="https://serpapi.com/?utm_source=scrapling" target="_blank" title="Scrape Google and other search engines with SerpApi"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/SerpApi.png"></a>
 <a href="https://visit.decodo.com/Dy6W0b" target="_blank" title="Try the Most Efficient Residential Proxies for Free"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/decodo.png"></a>
 <a href="https://www.webshare.io/?referral_code=48r2m2cd5uz1" target="_blank" title="The Most Reliable Proxy with Unparalleled Performance"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/webshare.png"></a>
 <a href="https://proxiware.com/?ref=scrapling" target="_blank" title="Collect Any Data. At Any Scale."><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/proxiware.png"></a>

@@ -198,12 +198,12 @@ result.items.to_json("quotes.json")
   </tr>
   <tr>
     <td width="200">
-      <a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank" title="hCaptcha solver as an API.">
-        <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/Nonecap.png">
+      <a href="https://www.goproxies.com/" target="_blank" title="Reliable search data, without the CAPTCHA headache.">
+        <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/goproxies.png">
       </a>
     </td>
     <td>
-    هل تظهر اختبارات hCaptcha أثناء تشغيل Scrapling؟ يعيد <a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank">NoneCap</a> رموز hCaptcha صالحة عبر API واحدة، مع دعم مفاتيح المواقع (sitekeys) من نوع Enterprise. تحصل على 1,300 وحدة رصيد مجانية عند التسجيل.
+    <a href="https://www.goproxies.com/" target="_blank">GoProxies</a> يدعم مشاريعك بأكثر من 80 مليون عنوان IP سكني في أكثر من 200 موقع جغرافي، ويوفر اتصالات سريعة وموثوقة، واستهدافًا جغرافيًا دقيقًا، وباقات مرنة للشركات من جميع الأحجام.
     </td>
   </tr>
   <tr>
@@ -227,7 +227,6 @@ result.items.to_json("quotes.json")
 
 <br/>
 
-<a href="https://serpapi.com/?utm_source=scrapling" target="_blank" title="Scrape Google and other search engines with SerpApi"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/SerpApi.png"></a>
 <a href="https://visit.decodo.com/Dy6W0b" target="_blank" title="Try the Most Efficient Residential Proxies for Free"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/decodo.png"></a>
 <a href="https://www.webshare.io/?referral_code=48r2m2cd5uz1" target="_blank" title="The Most Reliable Proxy with Unparalleled Performance"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/webshare.png"></a>
 <a href="https://proxiware.com/?ref=scrapling" target="_blank" title="Collect Any Data. At Any Scale."><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/proxiware.png"></a>
